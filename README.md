@@ -10,7 +10,7 @@ Backend-focused developer currently learning and building scalable systems and e
 `React` `Vite` `Tailwind CSS`
 
 **Backend & Databases**
-`Node.js` `Express.js` `Bun` `PostgreSQL` `MongoDB` `REST APIs`
+`Node.js` `Express.js` `Bun` `PostgreSQL` `MongoDB` `Prisma` `REST APIs`
 
 **Tools & Platforms**
 `Git` `GitHub` `Postman` `Linux` `Vercel`
