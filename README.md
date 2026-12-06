@@ -1,5 +1,5 @@
 ## Akshat Gupta
-*Backend Developer*
+**Backend Developer**
 
 Backend-focused developer currently learning and building scalable systems and exploring system design and open source.
 
@@ -26,5 +26,5 @@ Backend-focused developer currently learning and building scalable systems and e
 
 ### Connect with Me
 
-`X / Twitter` [@akshat_010_](https://twitter.com/akshatgupta010) · `LinkedIn` [akshatgupta0016](https://linkedin.com/in/akshatgupta0016) · `Email` guptaak0707@gmail.com
+`X / Twitter` [@akshatgupta010](https://twitter.com/akshatgupta010) · `LinkedIn` [akshatgupta0016](https://linkedin.com/in/akshatgupta0016) · `Email` guptaak0707@gmail.com
 
